@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Codex_ity</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>body{scroll-behavior: smooth;}</style>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark shadow-sm">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold text-light" href="index.html#Hero">Codex_ity</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mynavbar">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html#Hero">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#Skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#Projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="py-5 text-light">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5 fade-left">
+          <h2 class="text mb-3">Let’s Connect</h2>
+          <p>Got a question or idea? Reach out below ✨</p>
+          <ul class="list-unstyled">
+            <li><strong>Email:</strong> <a href="mailto:alagbotasnim@gmail.com" class="text">alagbotasnim@gmail.com</a>
+            </li>
+            <li><strong>Location:</strong> Abuja, Nigeria</li>
+          </ul>
+        </div>
+        <div class="col-lg-7 fade-right">
+          <form action="https://formspree.io/f/mwpezzjq" method="POST" class="card-dark p-4">
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" id="name" name="name" class="form-control" required aria-label="Enter your name">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Your Email</label>
+              <input type="email" id="email" name="email" class="form-control" required aria-label="Enter your email">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" rows="5" class="form-control" required
+                aria-label="Enter your message"></textarea>
+            </div>
+            <button type="submit" class="btn btn w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-center text-light py-3">
+    <p>© 2025 Codex_ity | Built with 💙 by Tasnim</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
